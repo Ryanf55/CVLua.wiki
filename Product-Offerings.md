@@ -13,6 +13,13 @@ I can provide a variety of products to integrate a CV2.0 with an OpenTX radio. T
 * Software Scripts
   * CVLua pre-compiled Lua Script
 
+Ordering Instructions:
+Select your product offerings here:
+Then, pay over PayPal the amount it says. 
+Once the order info and payment is received, expect an email within 24 hours with tracking. 
+
+Note: If product is out of stock, the ordering form will indicate so. Assume everything is in stock.
+
 
 
  
